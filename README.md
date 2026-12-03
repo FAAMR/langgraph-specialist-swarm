@@ -5,7 +5,7 @@ A multi-agent content-creation workflow built with **LangGraph** and **Ollama** 
 ## Project Structure
 
 ```text
-task7_MLOPs/
+langgraph-specialist-swarm/
 └── langgraph-swarm/
     ├── README.md           # Detailed architecture & Mermaid diagram
     ├── requirements.txt    # Core dependencies
